@@ -1,0 +1,6 @@
+{
+  "appId": "com.nekovault.app",
+  "appName": "Neko Vault",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
